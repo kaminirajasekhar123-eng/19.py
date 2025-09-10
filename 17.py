@@ -1,0 +1,1 @@
+To access multiple items from a list, we use slicing!
