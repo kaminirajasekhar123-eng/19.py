@@ -1,0 +1,5 @@
+aTuple = (100, 200, 300, 400, 500)
+temp = list(aTuple)
+temp.pop(2)
+aTuple = tuple(temp)
+print(aTuple)
